@@ -1,0 +1,56 @@
+@import 'tailwindcss';
+
+[data-theme="basis_wit"] {
+    --primary: #dddddd;
+    --secondary: #efefef;
+    --background: #ffffff;
+    --highlight: #4F6F52;
+    --text: #1A1A1A;
+    --textbox: #ffffff;
+
+    --kader: url('../images/kaders/kader_groen.png'), linear-gradient(to top, var(--secondary) 50%, var(--background) 100%);
+}
+
+[data-theme="nacht_zwart"] {
+    --primary: #000000;
+    --secondary: #222222;
+    --background: #151515;
+    --highlight: #e47b41;
+    --text: #ffffff;
+    --textbox: #ffffff;
+
+    --kader: url('../images/kaders/kader_oranje.png'), linear-gradient(to top, var(--secondary) 50%, var(--background) 100%);
+}
+
+[data-theme="moss_groen"] {
+     --primary: #3C6255;
+    --secondary: #61876E;
+    --background: #A6BB8D;
+    --highlight: #EAE7B1;
+    --text: #000000;
+    --textbox: #ffffff;
+
+    --kader: url('../images/kaders/kader_groengeel.png'), linear-gradient(to top, var(--secondary) 50%, var(--background) 100%);
+}
+
+[data-theme="marine_blauw"] {
+    --primary: #363062;
+    --secondary: #435585;
+    --background: #818FB4;
+    --highlight: #F5E8C7;
+    --text: #000000;
+    --textbox: #ffffff;
+
+    --kader: url('../images/kaders/kader_lichtgeel.png'), linear-gradient(to top, var(--secondary) 50%, var(--background) 100%);
+}
+
+[data-theme="perzik_roze"] {
+  --primary: #FF6666;
+    --secondary: #FF8989;
+    --background: #FCAEAE;
+    --highlight: #FFEADD;
+    --text: #000000;
+    --textbox: #ffffff;
+
+    --kader: url('../images/kaders/kader_beige.png'), linear-gradient(to top, var(--secondary) 50%, var(--background) 100%);
+}

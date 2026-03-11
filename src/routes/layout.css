@@ -1,0 +1,79 @@
+@import 'tailwindcss';
+
+/* oude kleuren thema styles */
+
+ /* -------------------- */
+/* scemantic elementen */
+body {
+    background-color: var(--background);
+}
+
+nav {
+    background-color: var(--primary);
+}
+
+footer {
+    width: auto;
+    background-color: var(--primary);
+}
+
+main section, .theme_menu {
+    background-color: var(--secondary);
+}
+
+p, a, button, li, label, h1, h2, h3, h4, h5, h6 td, th {
+    color: var(--text);
+}
+
+a:hover {
+    color: var(--highlight);
+    transition: 0.3s;
+}
+
+.highlight {
+    color: var(--highlight);
+}
+
+select, input, textarea {
+    background-color: var(--textbox);
+    border-color: var(--primary);
+}
+
+ /* -------  */
+/* classes */
+.border, .border-t, .border-b, .border-l, .border-r {
+    border-color: var(--secondary);
+}
+
+.kader {
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: bottom;
+}
+
+.kleur {
+    /* background-color: var(--secondary); */
+    color: var(--text);
+    transition: 0.3s;
+}
+
+.kleur:nth-child(1):hover {
+    background-color: #eeeeee;
+    color: #61876E;
+}
+.kleur:nth-child(2):hover {
+    background-color: #000000;
+    color: #e47b41;
+}
+.kleur:nth-child(5):hover {
+    background-color: #FF6666;
+    color: #FFEADD;
+}
+.kleur:nth-child(3):hover {
+    background-color: #3C6255;
+    color: #EAE7B1;
+}
+.kleur:nth-child(4):hover {
+    background-color: #363062;
+    color: #F5E8C7;
+}
